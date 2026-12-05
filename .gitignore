@@ -1,0 +1,20 @@
+# API Keys and Configuration
+config.py
+.env
+.env.*
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE Files
+.idea/
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
